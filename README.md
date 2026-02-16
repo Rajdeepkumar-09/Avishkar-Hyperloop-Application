@@ -23,7 +23,7 @@ This repository contains the **Hyperloop Control Dashboard**, a futuristic, data
 
 ### 3. ⚡ Energy Optimization
 * **Energy Tips:** Fetches dynamic optimization tips using a public API (JSONPlaceholder) to simulate AI-driven energy advice for the engineering team.
-* **Efficiency Analysis:** Interactive bar charts compare speed vs. battery usage across the fleet.
+* **Efficiency Analysis:** Interactive bar charts compare speed across the fleet.
 
 ### 4. 🛠️ Comparisons & Analytics
 * **Pod Comparator:** A dedicated tool to select two specific pods and compare their metrics side-by-side.
